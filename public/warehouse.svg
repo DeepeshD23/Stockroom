@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 780">
+<title>Isometric warehouse shelves, pallets and a forklift</title>
+<defs>
+  <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#557697"/><stop offset="1" stop-color="#2f5077"/></linearGradient>
+  <linearGradient id="beam"><stop stop-color="#ffa053"/><stop offset="1" stop-color="#ed6227"/></linearGradient>
+  <linearGradient id="packet" x2=".2" y2="1"><stop stop-color="#ffcb8b"/><stop offset="1" stop-color="#f6a35f"/></linearGradient>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#b4d4ed"/><stop offset="1" stop-color="#6186b2"/></linearGradient>
+  <filter id="shadow" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <g id="label">
+    <rect width="20" height="13" rx="1.5" fill="#fff3dc"/>
+    <path stroke="#67473e" stroke-width="1.2" d="M3 3v5m2-5v5m3-5v5m4-5v5m2-5v5m3-5v5M3 10h9"/>
+  </g>
+  <!-- Modular cartons and steel racks drawn in the local shelf plane. -->
+  <g id="box">
+    <path fill="#ffe3b3" d="M0-46 42-88h50L50-46Z"/>
+    <path fill="#ce6938" d="M50-46 92-88v46L50 0Z"/>
+    <path fill="url(#packet)" d="M0-46h50V0H0Z"/>
+    <path fill="#fff3d1" d="M19-46 61-88h12L31-46Z"/>
+    <path fill="#ffdb9d" d="M19-46h12v14H19Z"/>
+    <use xlink:href="#label" x="6" y="-21"/>
+    <path stroke="#aa5b30" stroke-width="1.4" d="M37-8v-7m-2 2 2-3 2 3m4 5v-7m-2 2 2-3 2 3M34-6h12"/>
+  </g>
+  <g id="blue">
+    <path fill="#d2e5fb" d="M0-40 42-82h50L50-40Z"/>
+    <path fill="#466da2" d="M50-40 92-82v42L50 0Z"/>
+    <path fill="url(#metal)" d="M0-40h50V0H0Z"/>
+    <path fill="#f4f9ff" d="M19-40 61-82h12L31-40Z"/>
+    <path fill="#cbe2fb" d="M19-40h12v12H19Z"/>
+    <use xlink:href="#label" x="6" y="-19"/>
+  </g>
+  <g id="bin">
+    <path fill="#f1f7fc" d="M0-28 44-72h50L50-28Z"/>
+    <path fill="#6786ac" d="M50-28 94-72v28L50 0Z"/>
+    <path fill="#bccfe2" d="M0-28h50V0H0Z"/>
+    <rect fill="#466181" x="14" y="-21" width="22" height="6" rx="3"/>
+    <path stroke="#e4f2fd" stroke-width="3" d="M0-26h50"/>
+  </g>
+  <g id="post">
+    <path fill="#294366" d="M0 0v-240l5-5v240Z"/>
+    <path fill="url(#metal)" d="M-7 0v-240h7V0Z"/>
+    <path stroke="#416088" stroke-width="2" stroke-dasharray="3 9" d="M-3-7v-224"/>
+    <path fill="#d9edfa" d="M-7-240h7l5-5h-7Z"/>
+    <path fill="#2a405a" d="M-11 3h14v-8h-14Z"/>
+  </g>
+  <g id="shelf">
+    <path fill="#749abe" d="M0-9 58-67h114L114-9Z"/>
+    <path fill="#a6482e" d="m114-9 58-58v9L114 0Z"/>
+    <path fill="url(#beam)" d="M0 0v-10h114V0Z"/>
+    <path stroke="#ffc081" stroke-width="1.7" d="M0-10h114"/>
+    <path stroke="#ffedcf" stroke-width="4" d="M12-5h15m52 0h15"/>
+  </g>
+  <g id="rowA">
+    <use xlink:href="#shelf"/>
+    <use xlink:href="#box" x="10" y="-15"/>
+    <use xlink:href="#blue" x="63" y="-15"/>
+  </g>
+  <g id="rowB">
+    <use xlink:href="#shelf"/>
+    <use xlink:href="#bin" x="10" y="-15"/>
+    <use xlink:href="#bin" x="10" y="-44"/>
+    <use xlink:href="#box" x="63" y="-15"/>
+  </g>
+  <g id="rowC">
+    <use xlink:href="#shelf"/>
+    <use xlink:href="#box" x="11" y="-15"/>
+    <use xlink:href="#box" x="64" y="-15"/>
+  </g>
+  <g id="back">
+    <use xlink:href="#post" x="58" y="-58"/>
+    <use xlink:href="#post" x="172" y="-58"/>
+    <path stroke="#5e81aa" stroke-width="4" fill="none" d="m58-66 114-171M58-236 172-65"/>
+  </g>
+  <g id="rack">
+    <use xlink:href="#back"/>
+    <use xlink:href="#back" x="114"/>
+    <use xlink:href="#back" x="228"/>
+    <use xlink:href="#rowA" y="-9"/>
+    <use xlink:href="#rowC" y="-85"/>
+    <use xlink:href="#rowB" y="-161"/>
+    <use xlink:href="#post"/>
+    <use xlink:href="#rowC" x="114" y="-9"/>
+    <use xlink:href="#rowB" x="114" y="-85"/>
+    <use xlink:href="#rowA" x="114" y="-161"/>
+    <use xlink:href="#post" x="114"/>
+    <use xlink:href="#rowB" x="228" y="-9"/>
+    <use xlink:href="#rowA" x="228" y="-85"/>
+    <use xlink:href="#rowC" x="228" y="-161"/>
+    <use xlink:href="#post" x="228"/>
+    <use xlink:href="#post" x="342"/>
+    <path fill="none" stroke="#8bb1cd" stroke-width="4" d="m347-12 50-114-50-100m50 164-50-49 50-173"/>
+    <path fill="#c9e0f5" d="M-7-236h350l59-59H51Z"/>
+    <path fill="#668cb4" d="M-7-236h350v9H-7Z"/>
+    <path fill="#47628b" d="m343-236 59-59v9l-59 59Z"/>
+    <path stroke="#8fb1d6" stroke-width="1" d="m107-236 59-59m55 59 59-59"/>
+  </g>
+  <g id="pallet">
+    <path fill="#304661" d="M0 0v-13h116V0Z"/>
+    <path fill="#aa653d" d="m116 0 59-59v-13l-59 59Z"/>
+    <path fill="#ffcf97" d="M0-13 59-72h116L116-13Z"/>
+    <path stroke="#c5915c" stroke-width="4" d="m18-13 59-59m-39 59 59-59m-39 59 59-59m-39 59 59-59m-39 59 59-59"/>
+    <path fill="#ec9b61" d="M0 0v-13h116v5H0ZM0 0h116v-3H0Z"/>
+    <path stroke="#de894d" stroke-width="14" d="M7-10v9m51-9v9m51-9v9"/>
+  </g>
+  <g id="wheel">
+    <ellipse rx="22" ry="24" cx="10" cy="-10" fill="#0d182c"/>
+    <path fill="#0d182c" d="m-17-15 13-14L28 5 14 19Z"/>
+    <ellipse rx="22" ry="24" fill="#192944"/>
+    <circle r="13" fill="#7596b7"/><circle r="9" fill="#aecde0"/><circle r="5" fill="#304868"/>
+  </g>
+  <g id="lift">
+    <path fill="#152942" d="M-100 0H66l101-101H0Z" opacity=".55"/>
+    <path fill="#7593ac" d="m-100-5 8-8H7v8Zm36-36 8-8h99v8Z"/>
+    <path fill="#273951" d="M-100-5H7v4h-107Zm36-36h107v4H-64Z"/>
+    <path fill="#0e233b" d="M9-25h115l49-49-2-29H41Z"/>
+    <path fill="#344e6b" d="M0-51 53-104h114l-53 53Z"/>
+    <path fill="#597492" d="M123-49 174-100v29l-51 51Z"/>
+    <path fill="#172b45" d="M55-96h43v21H55Z"/>
+    <path fill="#1b304a" d="M84-74v-51h15v51Z"/>
+    <path fill="#455f7f" d="m84-125 22-22h15l-22 22Z"/>
+    <path fill="#172a43" d="m99-125 22-22v54L99-71Z"/>
+    <path fill="none" stroke="#172944" stroke-width="5" d="m46-70-9-31m-9 4 20-11M80-68v-83m40 47v-88m-85 79 28-79"/>
+    <path fill="#ffa240" d="M4-63h65v-19h55v58H4Z"/>
+    <path fill="#db5b24" d="M124-82 175-133v58l-51 51Z"/>
+    <path fill="#ffcb74" d="m69-82 51-51h55l-51 51Z"/>
+    <path fill="#fa7c24" d="M5-62h119v36H5Z"/>
+    <path fill="#263953" d="M2-32h122v13H2Zm122 0 51-51v13l-51 51Z"/>
+    <path stroke="#ffdc9b" stroke-width="3" d="M72-80h50"/>
+    <path stroke="#7c3821" stroke-width="3" d="m136-80 27-27m-27 34 27-27m-27 34 27-27"/>
+    <use xlink:href="#wheel" x="24" y="-24"/>
+    <use xlink:href="#wheel" transform="translate(98 -21) scale(.85)"/>
+    <path fill="none" stroke="#223955" stroke-width="7" d="M84-79v-76H30L15-64"/>
+    <path fill="#ffa447" d="M19-151h75v-9H19Z"/>
+    <path fill="#ffcf83" d="m19-160 47-47h75l-47 47Z"/>
+    <path fill="#d7652b" d="m94-160 47-47v9l-47 47Z"/>
+    <path stroke="#234161" stroke-width="6" d="m38-166 35-35m-19 35 35-35m-19 35 35-35m-19 35 35-35"/>
+    <path fill="#203650" d="M-7-6v-168h12V-6Zm45-113v-100h12v100Z"/>
+    <path fill="#8eb2d2" d="M-7-174h4V-6h-4Zm45-45h4v100h-4Z"/>
+    <path fill="#5c7d9e" d="m-7-174 45-45h12L5-174Z"/>
+    <path fill="#283d56" d="m-7-165 45-45v-9l-45 45Z"/>
+    <path fill="#ffe3a3" d="M51-56h17v10H51Z"/>
+    <path fill="#f78026" d="M105-204v-8a6 6 0 0 1 12 0v8Z"/>
+  </g>
+</defs>
+<g stroke="#96bbe3" stroke-width="1.5" fill="none" opacity=".5">
+  <path stroke-dasharray="5 9" d="M60 399v-91l317-183 362 209v105M143 534v64l259 149 281-162v-67"/>
+  <path d="M102 197h14m-7-7v14m502-42h14m-7-7v14M69 562h14m-7-7v14m609 42h14m-7-7v14M261 85h14m-7-7v14"/>
+</g>
+<path fill="#06152a" opacity=".6" filter="url(#shadow)" d="M399 281 752 483 400 713 48 484Z"/>
+<path fill="#213754" d="M48 468v24l352 203v-24Z"/>
+<path fill="#192e4c" d="M752 468v24L400 695v-24Z"/>
+<path fill="url(#floor)" stroke="#91b4d4" stroke-width="1.5" d="M48 468 400 265l352 203-352 203Z"/>
+<path fill="none" stroke="#a0c2dd" opacity=".32" d="M136 417 488 620M224 367l352 203M312 316l352 203M136 519l352-203M224 570l352-203M312 621l352-203"/>
+<path fill="#112742" opacity=".47" d="m76 461 332-182 313 181-77 56-249-139-239 134Z"/>
+<path stroke="#ffd396" stroke-width="3" fill="none" stroke-dasharray="13 9" d="m223 516 166-96 200 115M347 599l51 30 63-36"/>
+<g transform="matrix(.866 .5 0 1 340 323)">
+  <use xlink:href="#rack"/>
+  <rect x="128" y="-250" width="55" height="31" rx="4" fill="#233c60" stroke="#a9c8e2" stroke-width="2"/>
+  <text x="155" y="-228" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="19" fill="white" font-weight="bold">A1</text>
+</g>
+<g transform="matrix(-.68 .3926 0 .79 358 369)">
+  <use xlink:href="#rack"/>
+</g>
+<g transform="matrix(.78 .45 0 .9 207 543)">
+  <use xlink:href="#pallet"/>
+  <use xlink:href="#box" x="11" y="-19"/>
+  <use xlink:href="#box" x="65" y="-19"/>
+  <use xlink:href="#blue" x="12" y="-66"/>
+</g>
+<g transform="matrix(.92 .531 0 1.06 387 533)">
+  <use xlink:href="#lift"/>
+  <use xlink:href="#box" transform="translate(-90 -14) scale(1.55 1.34)"/>
+</g>
+<g fill="#ff9447">
+  <circle cx="60" cy="306" r="4"/><circle cx="738" cy="333" r="4"/>
+  <circle cx="402" cy="746" r="4"/>
+</g>
+</svg>
